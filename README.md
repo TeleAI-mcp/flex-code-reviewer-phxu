@@ -1,2 +1,3 @@
-# flex-code-reviewer-phxu
-Automated issue comment bot repository
+# Flex Code Reviewer Phxu
+
+Automated issue comment bot repository.
